@@ -9,7 +9,7 @@ General
 Development
 -----------
 
-- [ ] Move TODO to the project's wiki
+- [x] Move TODO to the project's wiki
 - [ ] Create `CONTRIBUTING.md`
 - [ ] Add specifications (for data files, chapters, drawings,...) in the
 project's wiki
