@@ -20,6 +20,11 @@ How to use the guide
 
 - [ ] Create a dedicated document on how to use the guide (for readers)
 
+Assets
+------
+
+- [ ] Uniform terminal style in screenshots of terminals
+
 Chapter 0
 ---------
 
