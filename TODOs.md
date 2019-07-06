@@ -32,9 +32,10 @@ Chapter 0
 - [x] Introduce the terminal emulator
 - [x] Introduce the pure command line interface (TTY terminal)
 - [X] Introduce different Shell interpreters (`sh`, `zsh`, `bash`,...)
-- [ ] Explain the difference between a CLI input's components: Command, options
+- [ ] Differentiate between Shell built-ins and external programs
+- [x] Explain the difference between a CLI input's components: Command, options
 and arguments
-- [ ] Escaping special characters
+- [ ] Shorthands for specifying options
 - [ ] Shortcut keys
 - [ ] Auto-complete
 
