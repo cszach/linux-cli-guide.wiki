@@ -41,7 +41,7 @@ and arguments
 - [ ] Assign tags
 - [ ] Proof read
 - [ ] Add approximate time to finish
-- [ ] Chapter summary
+- [x] Chapter summary
 - [ ] Chapter quiz
 
 Chapter 1
