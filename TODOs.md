@@ -38,7 +38,7 @@ and arguments
 - [x] Shorthands for specifying options
 - [x] Shortcut keys
 - [x] Auto-complete
-- [ ] Assign tags
+- [x] Assign tags
 - [ ] Proof read
 - [ ] Add approximate time to finish
 - [x] Chapter summary
