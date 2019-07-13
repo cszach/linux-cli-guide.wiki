@@ -39,8 +39,8 @@ and arguments
 - [x] Shortcut keys
 - [x] Auto-complete
 - [x] Assign tags
-- [ ] Proof read
-- [ ] Add approximate time to finish
+- [x] Proof read
+- [x] Add approximate time to finish
 - [x] Chapter summary
 - [x] Chapter quiz
 
