@@ -42,7 +42,7 @@ and arguments
 - [ ] Proof read
 - [ ] Add approximate time to finish
 - [x] Chapter summary
-- [ ] Chapter quiz
+- [x] Chapter quiz
 
 Chapter 1
 ---------
